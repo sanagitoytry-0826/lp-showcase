@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LP ショーケース</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+      background: #0a0a0a;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    h1 {
+      font-size: 2rem;
+      letter-spacing: 0.2em;
+      margin-bottom: 0.5em;
+      color: #f0e6d3;
+    }
+    p.subtitle {
+      color: #888;
+      margin-bottom: 3rem;
+      letter-spacing: 0.1em;
+    }
+    .cards {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .card {
+      width: 320px;
+      background: #111;
+      border-radius: 12px;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.3s, box-shadow 0.3s;
+      border: 1px solid #222;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    }
+    .card img {
+      width: 100%;
+      display: block;
+    }
+    .card-body {
+      padding: 1.2rem 1.5rem;
+    }
+    .card-body h2 {
+      font-size: 1.2rem;
+      margin-bottom: 0.4rem;
+    }
+    .card-body p {
+      font-size: 0.85rem;
+      color: #888;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 0.5rem;
+    }
+    .badge.sushi { background: #8b0000; color: #ffd4d4; }
+    .badge.jewelry { background: #1a1a4e; color: #c8d4ff; }
+  </style>
+</head>
+<body>
+  <h1>LP ショーケース</h1>
+  <p class="subtitle">ランディングページ サンプル集</p>
+  <div class="cards">
+    <a class="card" href="sushi/">
+      <img src="sushi/slide_01.jpg" alt="寿司LP プレビュー">
+      <div class="card-body">
+        <span class="badge sushi">和食</span>
+        <h2>高級寿司 ランディングページ</h2>
+        <p>10枚構成の高級寿司店向けLPデザイン</p>
+      </div>
+    </a>
+    <a class="card" href="jewelry/">
+      <img src="jewelry/slide_01.jpg" alt="ジュエリーLP プレビュー">
+      <div class="card-body">
+        <span class="badge jewelry">ジュエリー</span>
+        <h2>高級ジュエリー ランディングページ</h2>
+        <p>10枚構成の高級ジュエリーブランド向けLPデザイン</p>
+      </div>
+    </a>
+  </div>
+</body>
+</html>
